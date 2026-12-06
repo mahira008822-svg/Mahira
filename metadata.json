@@ -1,0 +1,6 @@
+{
+  "name": "ForgeCraft Studio",
+  "description": "Self-contained AI App and Website Builder Platform with level-based guided exercises, instant multi-page live preview, full HTML code export, built-in OTP and calling fallbacks, and 1-click Android APK and Play Store package export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
